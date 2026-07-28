@@ -1,0 +1,13 @@
+<html>
+    <head></head>
+    <body>
+        <h1>Hello World, Saya Bela Mafidatul Maulidina</h1>
+        <p> Ini adalah hari pertama saya belajar HTML. Saya siap menjadi Programmer RPL yang hebat</p>
+<h3> Biodata Singkat:</h3>
+<ul> 
+<li>Nama Lengkap: Bela Mafidatul Maulidina</li>
+<li>Kelas: X RPL-A</li>
+<li>Hobi: Mendengarkan Musik</li>
+</ul>
+</body>
+</html>
